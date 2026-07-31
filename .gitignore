@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+venv/
+.streamlit/secrets.toml
+# Python-generated cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secret API keys
+.env
+
+# VS Code workspace settings
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
